@@ -4,7 +4,13 @@
 **Kelompok:** 1
 **Profil gateway:** A (Hemat)
 **Dataset:** UCI Individual Household Electric Power Consumption
-**Anggota:** [ISI NAMA DAN NIM]
+**Anggota:** 
+"Tiara Puspita Devi"
+"Muhammad Yazid Aqil Akhsani"
+"Muhamad Aulia Urrahman"
+"Zafan Ahmad Rau"
+"Dimas Adi Saputra"
+"Nevita Rahma Hidayati"
 
 ---
 
