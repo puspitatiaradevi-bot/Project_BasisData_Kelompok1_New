@@ -103,7 +103,7 @@ Query verifikasi ada di akhir `02_load.sql`:
 - Judul: *Individual Household Electric Power Consumption*
 - Penyedia: UCI Machine Learning Repository
 - Lisensi: CC BY 4.0
-- Tanggal unduh: [ISI TANGGAL UNDUH]
+- Tanggal unduh: 9 Desember 2026
 
 ---
 
