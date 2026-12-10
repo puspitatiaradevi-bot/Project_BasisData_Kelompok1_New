@@ -49,6 +49,10 @@ Jalankan dari shell MariaDB, dengan urutan persis seperti ini:
 ```sql
 SOURCE D:/tubes_basdat/sql/01_schema.sql;
 SOURCE D:/tubes_basdat/sql/02_load.sql;
+SOURCE D:/tubes_basdat/sql/03_workload.sql;
+SOURCE D:/tubes_basdat/sql/04_security.sql;
+SOURCE D:/tubes_basdat/sql/05_objects.sql;
+SOURCE D:/tubes_basdat/sql/03b_biaya_indeks.sql;
 ```
 
 | Berkas | Fungsi |
